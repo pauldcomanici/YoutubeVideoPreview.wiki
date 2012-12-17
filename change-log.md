@@ -1,0 +1,48 @@
+**Version 2.0.0**
+- sync extension settings across different computers where you use Google Chrome and same user;
+- fix image rotation loop when you exit video thumbnail;
+- add Romanian translation;
+- prepare all strings to be localized;
+- code re-factoring;
+
+**Version 1.3.2**
+- Fix video rating display for new interface;
+- Improve video rating display;
+
+**Version 1.3.1**
+- Fix display of rating preview;
+
+**Version 1.3.0**
+- Change extension to use new extension API's (now it works with Google Chrome minimum version 18);
+- Improve options page;
+- Add about and feedback pages (you can go there from options, they will be improved);
+- Initial support for multilanguage;
+- Improve rating preview design;
+
+**Version 1.2.1**
+- You can enable/disable video rating preview from settings;
+
+**Version 1.2.0**
+- Now you can see bellow each video rating (if you don't see rating by default then mouse hover image, if rating still doesn't appear then that video doesn't have rating or it isn't available for you).
+
+**Version 1.1.4**
+- fix show initial image.
+
+**Version 1.1.3**
+- fix preview in channel for video section.
+
+**Version 1.1.2**
+- fix preview after change in YouTube HTML
+
+**Version 1.1.1**
+- add support for extension to work with https://www.youtube.com/
+
+**Version 1.1.0**
+- now works for all videos on YouTube, for Cosmic Panda, for the new interface (because image thumbnails have a greater width now and youtube doesn't provide thumbnails for that width, I use standard width of 120px so you will not see pixelated images)
+
+**Version 1.0.1**
+- when you are on YouTube you will see in the url bar YouTube Preview icon from where you can change extension settings;
+- you will be able to set thumbnail rotation time (default is 1000 milliseconds);
+
+**Version 1.0.0**
+- view more thumbnails when you mouse hover a video image;
