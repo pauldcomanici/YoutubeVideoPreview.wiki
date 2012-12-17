@@ -1,4 +1,4 @@
-# YouTube&trade; Video Preview
+**YouTube&trade; Video Preview**
 - is an extension for [Google Chrome](https://www.google.com/intl/en/chrome/browser/?hl=en)
 
 YouTube&trade; Video Preview helps you to determine if a video is what you are looking for by:
@@ -32,11 +32,11 @@ Extension requires some permissions, to read more more check [extension permissi
 
 ***
 
-**If you found an issue please submit it.**
+**If you found an issue please submit it.**  
 For issues please read: [New issue page](https://github.com/darkyndy/YoutubeVideoPreview/wiki/New-issue)
 
-**Do you want a new feature added?**
+**Do you want a new feature added?**  
 I'm happy to hear about it. You just need to go to [issues page](https://github.com/darkyndy/YoutubeVideoPreview/issues?state=open) check if that feature was already suggested, if yes add a comment to that issue if not create new issue.
 
-**Do you want to help?**
+**Do you want to help?**  
 That's great, please send me an email at darkyndy[at]gmail[dot]com and I will contact you.
