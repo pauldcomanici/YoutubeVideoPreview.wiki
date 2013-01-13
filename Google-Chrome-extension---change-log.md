@@ -1,7 +1,7 @@
 **Version 2.0.0**
 - sync extension settings across different computers where you use Google Chrome and same user;
 - fix image rotation loop when you exit video thumbnail;
-- improve performance;
+- improve performance for rating preview;
 - add Romanian translation;
 - prepare all strings to be localized;
 - code re-factoring;
