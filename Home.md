@@ -14,6 +14,8 @@ How many times you got [Rick Rolled](http://www.youtube.com/watch?v=1orMXD_Ijbs)
 Extension comes with an option page from where you can change:
 * rotation speed of video thumbnails
 -> by default is one second, but maybe you want to be 700 milliseconds, you can do that;
+* rating bar height displayed bellow video thumbnails
+-> by default is 4px, you can choose between 3px and 7px, you can select how you like it;
 * video rating toggle to enable/disable it
 -> maybe you don't want to see rating below each video, you can disable it;
 * extension icon visibility in address bar
