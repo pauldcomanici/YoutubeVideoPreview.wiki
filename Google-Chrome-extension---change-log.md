@@ -1,3 +1,7 @@
+**Version 2.1.0**
+- fix rotating thumbnails for some video, as now YouTube displays webp image types;
+- add option for changing rating bar height
+
 **Version 2.0.0**
 - sync extension settings across different computers where you use Google Chrome and same user;
 - fix image rotation loop when you exit video thumbnail;
