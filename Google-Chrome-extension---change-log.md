@@ -1,3 +1,7 @@
+**Version 2.2.0**
+- you Youtube API v3 (as v2 is deprecated);
+- change rating colors to use default ones from YouTube;
+
 **Version 2.1.0**
 - fix rotating thumbnails for some video, as now YouTube displays webp image types;
 - add option for changing rating bar height
