@@ -1,3 +1,6 @@
+**Version 2.2.1**
+- rename extension from "YouTube Video Preview" to "Video Preview" after it was taken down by Google as it didn't not comply with Google policies https://developer.chrome.com/webstore/branding#description﻿;
+
 **Version 2.2.0**
 - you Youtube API v3 (as v2 is deprecated);
 - change rating colors to use default ones from YouTube;
