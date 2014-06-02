@@ -1,7 +1,7 @@
-**YouTube&trade; Video Preview**
+**Video Preview (for use with YouTube&trade;)**
 - is an extension for [Google Chrome](https://www.google.com/intl/en/chrome/browser/?hl=en)
 
-YouTube&trade; Video Preview helps you to determine if a video is what you are looking for by:
+Video Preview (for use with YouTube&trade;) helps you to determine if a video is what you are looking for by:
 - adding video rating below each video image;
 - when you mouse hover any video image you will see 3 thumbnails from that video.
 
@@ -24,7 +24,7 @@ Extension comes with an option page from where you can change:
 -> there is also an option for this so you can set to just hide the icon without any confirmation;
 
 If you hide icon from address bar you can still go to the options page by going in browser menu then:
-> Tools > Extensions > Youtube video preview > Options
+> Tools > Extensions > Video Preview > Options
 
 From version 2.0.0 all your extension settings will be synced across all your computers where you use Google Chrome and logged in with same username.
 
