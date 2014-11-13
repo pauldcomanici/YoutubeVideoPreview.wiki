@@ -1,3 +1,8 @@
+**Version 2.2.2**
+- add option to see preview images on full placeholder (and is set by default);
+- localize string for new option;
+- code refactor;
+
 **Version 2.2.1**
 - rename extension from "YouTube Video Preview" to "Video Preview" after it was taken down by Google as it didn't not comply with Google policies https://developer.chrome.com/webstore/branding#description﻿;
 
