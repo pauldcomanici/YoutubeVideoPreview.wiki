@@ -1,3 +1,9 @@
+
+**Version 2.2.3**
+- fix add to queue that was not displayed;
+- thumbs will be shown for videos that ware under "Show more" option;
+- fix rating to be shown when moving between pages that didn't needed full page reload;
+
 **Version 2.2.2**
 - add option to see preview images on full placeholder (and is set by default);
 - localize string for new option;
