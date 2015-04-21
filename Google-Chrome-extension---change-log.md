@@ -1,4 +1,7 @@
 
+**Version 2.2.4**
+- removing option to view preview images in real size, it caused more issues;
+
 **Version 2.2.3**
 - fix add to queue that was not displayed;
 - thumbs will be shown for videos that ware under "Show more" option;
