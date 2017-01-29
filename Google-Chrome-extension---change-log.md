@@ -1,4 +1,7 @@
 
+**Version 2.2.5**
+- option to change color for like/dislike bar that appears bellow each thumbnail;
+
 **Version 2.2.4**
 - removing option to view preview images in real size, it caused more issues;
 
