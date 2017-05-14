@@ -1,4 +1,9 @@
 
+**Version 2.2.6**
+- fix extension to work with latest YouTube HTML structure;
+- fix translation for Romanian;
+- update rating bar to be position at the top of thumbnail (fixes overlap issue with YouTube progress);
+
 **Version 2.2.5**
 - option to change color for like/dislike bar that appears bellow each thumbnail;
 
