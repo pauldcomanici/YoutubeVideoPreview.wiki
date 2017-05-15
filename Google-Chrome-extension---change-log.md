@@ -1,3 +1,5 @@
+**Version 2.2.7**
+- fix issue where preview image for one video is shown for other videos;
 
 **Version 2.2.6**
 - fix extension to work with latest YouTube HTML structure;
