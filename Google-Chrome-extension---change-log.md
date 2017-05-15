@@ -1,3 +1,6 @@
+**Version 2.2.8**
+- add support for old YouTube UI;
+
 **Version 2.2.7**
 - fix issue where preview image for one video is shown for other videos;
 
