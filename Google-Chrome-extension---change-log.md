@@ -1,3 +1,8 @@
+
+**Version 2.2.9**
+- allow preview rotation speed to be set to 0, setting it to zero will disable this functionality;
+- update translation
+
 **Version 2.2.8**
 - add support for old YouTube UI;
 
